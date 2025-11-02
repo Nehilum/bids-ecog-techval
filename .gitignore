@@ -1,0 +1,11 @@
+results/
+*.mat
+*.log
+*.tiff
+*.eps
+*.png
+*.txt
+*.tsv
+
+log/
+*.txt

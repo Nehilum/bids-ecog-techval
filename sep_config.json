@@ -1,0 +1,157 @@
+{
+    "subjects": [
+        {
+            "individualName": "Carol",
+            "tasks": [
+                {
+                    "task_type": "SEP",
+                    "sessions": [
+                        {
+                            "date": "20230104",
+                            "conditions": {
+                                "left hand": ["cortec_20230104T105905"],
+                                "right hand": ["cortec_20230104T110217"]
+                            }
+                        },
+                        {
+                            "date": "20230905",
+                            "conditions": {
+                                "left hand": ["20230905T103435B07"],
+                                "right hand": ["20230905T102618B04"]
+                            }
+                        },
+                        {
+                            "date": "20231018",
+                            "conditions": {
+                                "left hand": ["20231018T102958B01"],
+                                "right hand": ["20231018T102550B01"]
+                            }
+                        },
+                        {
+                            "date": "20231122",
+                            "conditions": {
+                                "left hand": ["20231122T093643B02"],
+                                "right hand": ["20231122T092725B01"]
+                            }
+                        },
+                        {
+                            "date": "20231228",
+                            "conditions": {
+                                "left hand": ["20231228T112529B03"],
+                                "right hand": ["20231228T111746B02"]
+                            }
+                        },
+                        {
+                            "date": "20240205",
+                            "conditions": {
+                                "left hand": ["20240205T144802B01"],
+                                "right hand": ["20240205T144410B01"]
+                            }
+                        },
+                        {
+                            "date": "20240411",
+                            "conditions": {
+                                "left hand": ["20240411T101241B01"],
+                                "right hand": ["20240411T100459B01"]
+                            }
+                        },
+                        {
+                            "date": "20240524",
+                            "conditions": {
+                                "left hand": ["20240524T122939B01"],
+                                "right hand": ["20240524T121356B01"]
+                            }
+                        },
+                        {
+                            "date": "20240626",
+                            "conditions": {
+                                "left hand": ["20240626T102549B02"],
+                                "right hand": ["20240626T101859B02"]
+                            }
+                        },
+                        {
+                            "date": "20240801",
+                            "conditions": {
+                                "left hand": ["20240801T112512B01"],
+                                "right hand": ["20240801T111457B01"]
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "individualName": "Boss",
+            "tasks": [
+                {
+                    "task_type": "SEP",
+                    "sessions": [
+                        {
+                            "date": "20230809",
+                            "conditions": {
+                                "left hand": ["20230809T111529B06"],
+                                "right hand": ["20230809T114641B03"]
+                            }
+                        },
+                        {
+                            "date": "20230905",
+                            "conditions": {
+                                "left hand": ["20230905T111740B01"],
+                                "right hand": ["20230905T110645B02"]
+                            }
+                        },
+                        {
+                            "date": "20231122",
+                            "conditions": {
+                                "left hand": ["20231122T102353B01"],
+                                "right hand": ["20231122T101056B01"]
+                            }
+                        },
+                        {
+                            "date": "20231228",
+                            "conditions": {
+                                "left hand": ["20231228T115058B01"],
+                                "right hand": ["20231228T114327B01"]
+                            }
+                        },
+                        {
+                            "date": "20240205",
+                            "conditions": {
+                                "left hand": ["20240205T141857B01"],
+                                "right hand": ["20240205T141129B01"]
+                            }
+                        },
+                        {
+                            "date": "20240411",
+                            "conditions": {
+                                "left hand": ["20240411T103801B03"],
+                                "right hand": ["20240411T103121B01"]
+                            }
+                        },
+                        {
+                            "date": "20240524",
+                            "conditions": {
+                                "left hand": ["20240524T124426B01"],
+                                "right hand": ["20240524T124027B01"]
+                            }
+                        },
+                        {
+                            "date": "20240626",
+                            "conditions": {
+                                "left hand": ["20240626T104702B01"],
+                                "right hand": ["20240626T104147B02"]
+                            }
+                        },
+                        {
+                            "date": "20240801",
+                            "conditions": {
+                                "left hand": ["20240801T101634B02"],
+                                "right hand": ["20240801T102552B01"]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
