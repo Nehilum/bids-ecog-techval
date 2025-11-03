@@ -1,4 +1,4 @@
-# bids-ecog-techval-matlab
+# bids-ecog-techval
 
 Validation scripts and materials used to reproduce the technical validation results in our manuscript:
 Title: []
